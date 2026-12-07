@@ -1,0 +1,60 @@
+[server]
+# Only this computer can open the app. Remove this line to share it on your network.
+address = "localhost"
+
+[browser]
+gatherUsageStats = false
+
+[client]
+# Hides the developer "Deploy" button.
+toolbarMode = "minimal"
+
+# DataLens theme: navy surfaces with a teal accent; colour glows and motion come from datalens/style.py. Light and dark are both
+# defined, so the appearance follows the system setting and can be switched in Settings.
+[theme]
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+headingFont = "'Space Grotesk':https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&display=swap"
+codeFont = "'JetBrains Mono':https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap"
+baseRadius = "0.75rem"
+headingFontWeights = [700, 600, 600, 600, 600, 600]
+metricValueFontSize = "1.9rem"
+metricValueFontWeight = 600
+paddingTop = "0.75rem"
+linkUnderline = false
+
+[theme.sidebar]
+paddingTop = "0.25rem"
+
+[theme.light]
+primaryColor = "#0F766E"
+backgroundColor = "#F7F9FB"
+secondaryBackgroundColor = "#EDF1F5"
+textColor = "#0F172A"
+linkColor = "#0F766E"
+borderColor = "#D5DCE5"
+dataframeHeaderBackgroundColor = "#EDF1F5"
+
+[theme.light.sidebar]
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#EDF1F5"
+textColor = "#0F172A"
+linkColor = "#0F766E"
+borderColor = "#D5DCE5"
+primaryColor = "#0F766E"
+
+[theme.dark]
+primaryColor = "#0F8A80"
+backgroundColor = "#090E1C"
+secondaryBackgroundColor = "#161F36"
+textColor = "#E6EBF4"
+linkColor = "#5EEAD4"
+borderColor = "#27324A"
+dataframeHeaderBackgroundColor = "#141D2F"
+
+[theme.dark.sidebar]
+backgroundColor = "#0C1326"
+secondaryBackgroundColor = "#161F36"
+textColor = "#E6EBF4"
+linkColor = "#5EEAD4"
+borderColor = "#27324A"
+primaryColor = "#0F8A80"
